@@ -1,0 +1,7 @@
+groq
+python-dotenv
+streamlit
+PyPDF2
+python-docx
+schedule
+pywhatkit
